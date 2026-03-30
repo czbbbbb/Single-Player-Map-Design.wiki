@@ -1,5 +1,3 @@
-# Theme
-
 The theme of my single player map is around a church (or castle) with cemeteries right outside of the map, and the player will journey through the church. Inspired by L4D2 C10M3 (Death Toll - The Church)
 
 I want the player to feel anxious, but also wanderlust. Searching and exploring the environment.
