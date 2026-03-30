@@ -7,7 +7,7 @@ I want the player to feel anxious, but also wanderlust. Searching and exploring 
 Add images of some key textures that helped you decide on your theme.
 
 ![imagealt](https://github.com/czbbbbb/Single-Player-Map-Design/blob/41c7b844687397a4d46c7e85f1e3aa36c9bd194c/wad.png)
-
+The wad used in the image is: [bloodquake](https://www.quaketastic.com/?dir=files/bloodquake)
 ### 1. Where is this place in the world?
 -> A church in the middle of nowhere with barely any one to help running it.
 
