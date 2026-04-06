@@ -4,7 +4,7 @@ This is everything I feel like would fit the theme of the map, including: Real w
 
 ![alt](https://github.com/czbbbbb/Single-Player-Map-Design/blob/92dd2d9f9aaa0d8422f4658fee38ec653c3b6a4b/Real_World_Reference.jpg)
 
-I like the settings and architecture of the church as well as the background, they give that unsettling feeling of something going wrong as the sky turning from dawn to dusk.
+I like the settings and architecture of the church as well as the background, however, if I crank up the color of the sky, contrast and shadow, the image will give that unsettling feeling of something going wrong as the sky turning from dawn to dusk.
 
 **In-game Reference: Titan Station's Church of Unitology (Dead Space 2)**
 
