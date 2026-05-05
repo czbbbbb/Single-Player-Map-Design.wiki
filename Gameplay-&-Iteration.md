@@ -6,7 +6,8 @@ Difficulty scaling, as well as, resource allocation needs to be work on since it
 
 Or watch the video right below.
 
-[![Watch the video](https://i9.ytimg.com/vi/FFITh7r7UyQ/mqdefault.jpg?sqp=CJjb5c8G-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgTSg9MA8=&rs=AOn4CLCF24gTf83IcTze4cwWJUENtGOa0Q)](https://www.youtube.com/watch?v=FFITh7r7UyQ)
+[![Watch the video](https://img.youtube.com/vi/FFITh7r7UyQ/hqdefault.jpg)](https://www.youtube.com/embed/FFITh7r7UyQ)
+
 
 Here's the before and after (Pre lighting & detailed texturing phase) for 3 sections of the map:
 
