@@ -1,4 +1,3 @@
-[text](url)
 This video will explain the thought process and first iteration of the map after blockout phase. [Single Player Map - Iteration #1 Explanation](url)
 
 I feel like I did pretty well with the simple puzzle section using simple mechanic, however, I'm missing lighting guidance for players to solve it (which will be done by the next iteration.) I can't really say what challenge I managed to overcome, I can't recognize it on my own while working on the map.
