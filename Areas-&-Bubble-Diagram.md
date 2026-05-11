@@ -3,25 +3,24 @@
 ![imagealt](https://github.com/czbbbbb/Single-Player-Map-Design/blob/99558075c339b14e0e44117e3a17faf578255f27/bubblediagram.png)
 
 # Level 1: The False Church
-**A. The Graveyard**
-
-This is the entrance falsehood. It contains simple stone markers and a lone, static CCTV pole. Before the fire, this was a forgotten plot. Recently, it was a scorched pit, but today, the grass is inexplicably lush and green. The player should look for the contradiction—the unburnt grass against the charred CCTV pole. Who or what has the power to reset only this section of the world?
-
-Gameplay: Navigation and investigation.
-
-Pacing: Safe/Break. No enemies.
-
-Element: The player explores the scorched grass vs. the pristine church. This is a quiet beat to establish the atmosphere and the isolation of the middle-of-nowhere setting.
-
-**B. The Nave**
+**A. The Nave**
 
 The core false memory. It contains pews, a main altar, and fresh candles. This was a simple place of worship, but it is not what it appears to be. Everything is pristine and smells of incense, but the atmosphere is heavy. As the player investigates, they must be on the lookout for auditory, a quiet sound of a massive fire that doesn't match the new construction.
 
-Gameplay: Two combat encounters.
+Gameplay: One combat encounter.
 
-Enemies: Introduce simple enemies (Zombies) wandering around the area.
+Enemies: Introduce simple enemies hiding in both hallways in the area.
 
-Element: The front doors lock behind you as the Falsehood reacts to your presence. The first encounter is in the open pews; the second occurs as you approach the altar.
+Element: The front doors lock behind you as the Falsehood reacts to your presence. The first encounter is in the open pews; the second occurs as you approach the bell area.
+
+**B. Bell Area**
+The key that give access to the Office is placed in the Bell area, the player must navigate there to obtain the key and go back and open up the Office.
+
+Gameplay: Two combat encounter.
+
+Enemies: Introducing the player to ranged flying enemies (Wizard), and a melee enemy (Knight) acting as ambush.
+
+Element: Simple combat, introducing the player to the ranged flying enemies, and ambush.
 
 **C. Office**
 
@@ -31,46 +30,46 @@ Gameplay: Puzzle and resource gathering.
 
 Pacing: Safe/Break.
 
-Element: A small locked door puzzle. The player must find the button to open the passage behind the altar. This provides a narrative beat before the descent.
+Element: A small picture puzzle. The player must find the button to open the passage behind the bookshelf. This provides a narrative beat before the descent.
 
 # Level 2: The Infrastructure
-**D. Belfry/Vestry**
-
-This is the vertical physical path down. It contains narrow stairs, a bell rope, and supply cabinets. Its architectural style transitions from modern wood to older, medieval stone masonry. As the player descends, the new False Church's reality is failing: the drywall and plaster are peeling off to reveal charred wood underneath. The player should listen for the wind whistling through the soot-stained bell tower above them.
-
-Gameplay: Platforming and one combat encounter.
-
-Enemies: Introduce Ranged enemies, attacking from above in the rafters.
-
-Element: The path is a tight spiral staircase. The twist is the peeling reality; as the player descend, floor segments crumble, requiring careful jumps.
-
-**E. Utility Cellar (The "Plumbing")**
+**D. Utility Cellar**
 
 The main connection point between the human world above and the monster world below. It contains a boiler, water pipes, and a coal chute. Its style is cold and functional. Recently, the boiler ruptured, and now it is leaking ash instead of water. The player must watch for monsters (zombies) that have crawled up from somewhere.
 
-Gameplay: Three combat encounters.
+Gameplay: one combat encounter.
 
-Enemies: Introduce Ranged enemies, shooting from behind the leaking boiler.
+Enemies: No new enemy introduced.
 
-Element: CQB interactions, players must get close due to the amount of objects inside the room, navigate around each covers and fight off the threats.
+Element: CQB interaction, one enemy hiding around the corner and need to be checked.
 
 # Level 3: The Crypts 
-**F. Mortuary Preparation Room**
+**E. Mortuary Preparation Room**
 
-This area is permanently burnt and never reset, revealing the true extent of the recent horror. It contains stone morgue slabs and medical tools. Its style is ancient, cold, and entirely soot-covered. People once came here to prepare the dead, but recently, this room became a slaughterhouse.
+This area is dimly lit. It contains stone morgue slabs and medical tools. Its style is ancient, cold. People once came here to prepare the dead, but recently, this room became a slaughterhouse.
 
-Gameplay: One major combat encounter.
+Gameplay: One combat encounter.
 
-Enemies: Introduce the Heavy Enemy, guarding the preparation slabs.
+Enemies: Introduce the Zombie enemy, acting as recently dead people rising back to life.
 
-Element: The path behind you closes via a falling iron grate. Forcing the player to handle high-health targets in a confined arena.
+Element: A short combat encounter transition to the next area, mainly focused on environmental story telling/atmosphere.
 
-**G. Lake of Ash (End Destination)**
+**F. The Ashen Church**
 
-The source of everything. A massive, cavernous space beneath the church, carved from raw earth and stone. It is a true ossuary and dead destination. In the center, a powerful, pulsating, eldritch artifact floats. This object is responsible for re-projecting the perfect church every single night. The entire floor is a literal, deadly lake of ash, which the player must cross to reach and neutralize the corrupted eye that is in control of this place.
+This area is permanently burnt and never reset, revealing the true extent of the recent horror. Somethings are flipped, extend, even more dangerous with more encounters, as well as, numbers of enemies.
 
-Gameplay: Multi-wave encounter and boss element.
+Gameplay: Four combat encounters.
 
-Enemies: All types.
+Enemies: Introducing all types of enemies (now adding their Elite version).
 
-Element: Pacing reaches maximum intensity. The player must navigate the Lake of Ash (hazardous floor) while the Artifact periodically summons enemies. The Twist is the shifting reality—the room flickers between the pristine church and the burnt cavern, changing cover positions mid-fight (This is a place holder element since Quake 1 engine is ASS.)
+Element: A gauntlet challenge, including: platforming, and combat.
+
+**G. The Other World**
+
+The source of everything. A massive, blank space in another dimension. In the center, a bonfire. The player will rest here, waiting for the being to come and collect them, and take them to the next adventure exploring the cause.
+
+Gameplay: None, ending.
+
+Enemies: None.
+
+Element: This area exist as an end screen to the map.
