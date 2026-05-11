@@ -1,6 +1,6 @@
 # Bubble Diagram
 
-![imagealt](https://github.com/czbbbbb/Single-Player-Map-Design/blob/99558075c339b14e0e44117e3a17faf578255f27/bubblediagram.png)
+![imagealt](https://github.com/czbbbbb/Single-Player-Map-Design/blob/b304eca9a9acb5cce1355ef3eb9f77e5d45332a2/Updated_BubbleDiagram.png)
 
 # Level 1: The False Church
 **A. The Nave**
